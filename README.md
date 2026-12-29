@@ -4,14 +4,15 @@ I'm a data scientist with experience in production machine learning at Atera and
 
 At Atera, I worked on fraud detection, conversion forecasting, and customer retention. My work ranged from building and deploying an LLM agent to evaluating and monitoring predictive models in production.
 
-
 ## M.Sc. research · Ben-Gurion University
 
-How early can we detect signs of prediabetes, and how do the relationships between risk factors change as diagnosis approaches?
+**How early can routine health records reveal signs of prediabetes?**
 
-For my M.Sc. in Industrial Engineering and Management (Data Science), I studied longitudinal health records using Bayesian networks. I developed a scoring method for learning network structure and evaluated how well the models identified risk at different points before diagnosis.
+I studied longitudinal records from 27,472 people and adapted how Bayesian networks learn from changing data. My approach used cross-validation to favor network updates that improved detection of future cases.
 
-[Explore the early experiments and feature selection work](https://github.com/gilbiton1/prediabetes-thesis)
+In a retrospective matched cohort, the model identified **78.4% of future cases** in a window ending almost nine years before diagnosis (F1 0.666). Higher recall came at the cost of lower precision.
+
+[Explore the methods, network diagrams and results](https://github.com/gilbiton1/prediabetes-thesis#readme)
 
 ## Selected projects
 
