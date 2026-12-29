@@ -4,7 +4,6 @@ I'm a data scientist with experience in production machine learning at Atera and
 
 At Atera, I worked on fraud detection, conversion forecasting, and customer retention. My work ranged from building and deploying an LLM agent to evaluating and monitoring predictive models in production.
 
-One question connects my industry work and my research: how do we know a model still works when the population it learned from changes?
 
 ## M.Sc. research · Ben-Gurion University
 
