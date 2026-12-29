@@ -1,36 +1,27 @@
-# 👋 Hi, I'm Gil Biton
+# Hi, I'm Gil Biton 👋
 
-I'm a Data Scientist with an M.Sc. in Data Science (Research Track), specializing in machine learning solutions for real-world healthcare data.
+I'm a data scientist with experience in production machine learning at Atera and applied research at Ben-Gurion University.
 
- I focus on building robust and interpretable ML pipelines – from raw data to production-ready models.
+At Atera, I worked on fraud detection, conversion forecasting, and customer retention. My work ranged from building and deploying an LLM agent to evaluating and monitoring predictive models in production.
 
-##  Areas of Expertise
+One question connects my industry work and my research: how do we know a model still works when the population it learned from changes?
 
--  **Machine Learning & Deep Learning** – XGBoost, Random Forest, Logistic Regression, MLP, Transformers
--  **Time Series Analysis** – Temporal feature engineering, forecasting, multi-year prediction frameworks
--  **Clinical & Real-World Data** – EHR processing, advanced imputation, concept drift detection
--  **Computer Vision** – Image classification and segmentation for manufacturing defect detection (WAFER)
--  **Feature Selection & Interpretability** – Welch’s t-test, Cohen’s d, SHAP, clustering-based selection
+## M.Sc. research · Ben-Gurion University
 
-##  Featured Projects
+How early can we detect signs of prediabetes, and how do the relationships between risk factors change as diagnosis approaches?
 
--  [**Early Prediction of Prediabetes**](https://github.com/gilbiton1/prediabetes-thesis)  
-  Full ML pipeline on real EHR data: data preprocessing, temporal feature selection (t-test, bootstrapping, effect sizes), multi-year modeling (XGBoost, RF, MLP), Optuna-based hyperparameter tuning, and clinical insight extraction.
+For my M.Sc. in Industrial Engineering and Management (Data Science), I studied longitudinal health records using Bayesian networks. I developed a scoring method for learning network structure and evaluated how well the models identified risk at different points before diagnosis.
 
--  [**Manufacturing Defect Detection – WAFER Project**](https://github.com/gilbiton1/wafer-defect-detection)  
-  ML pipeline for semiconductor scratch classification based on tabular and visual features. Includes feature engineering (spatial, neighborhood-based), class imbalance handling, model evaluation.
+[Explore the early experiments and feature selection work](https://github.com/gilbiton1/prediabetes-thesis)
 
--  [**MobileBERT + LoRA Fine-Tuning**](https://github.com/gilbiton1/mobilebert-lora)  
-  Efficient transformer fine-tuning using LoRA on the GLUE and BoolQ tasks, with extensive NLP data augmentation.
+## Selected projects
 
--  [**Stock Price Prediction - Time Series Analysis**](https://github.com/gilbiton1/stock-price-prediction)
+| Project | What I explored |
+| --- | --- |
+| [MobileBERT + LoRA](https://github.com/gilbiton1/mobilebert-lora) | How data augmentation affects a compact language model during parameter-efficient fine-tuning |
+| [Semiconductor wafer inspection](https://github.com/gilbiton1/wafer-defect-detection) | How spatial patterns among neighboring dies help identify scratches on a wafer |
+| [Time-series forecasting](https://github.com/gilbiton1/stock-price-prediction) | Combining XGBoost with historical pattern matching using DTW and SAX |
 
-  Built a hybrid model for stock price direction forecasting by combining XGBoost with sequence similarity methods (DTW, SAX).
-  The approach integrates co-integrated stock data, nearest-neighbor pattern detection to capture both global trends and local temporal patterns.
+**Tools I use** · Python, SQL, scikit-learn, XGBoost, PyTorch, Snowflake, dbt
 
-
-##  Let's Connect
-
--  [LinkedIn](https://linkedin.com/in/gil-biton)
-- 📧 gilbiton1230@gmail.com
-
+[LinkedIn](https://linkedin.com/in/gil-biton) · [Email](mailto:gilbiton1230@gmail.com)
