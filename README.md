@@ -6,13 +6,14 @@ At Atera, I worked on fraud detection, conversion forecasting, and customer rete
 
 ## M.Sc. research · Ben-Gurion University
 
-**How early can routine health records reveal signs of prediabetes?**
+**Learning and explaining prediabetes risk under concept drift**
 
-I studied longitudinal records from 27,472 people and adapted how Bayesian networks learn from changing data. My approach used cross-validation to favor network updates that improved detection of future cases.
+I studied how relationships between clinical measurements evolve in the years before a prediabetes diagnosis. My work with Bayesian networks focused on two questions:
 
-In a retrospective matched cohort, the model identified **78.4% of future cases** in a window ending almost nine years before diagnosis (F1 0.666). Higher recall came at the cost of lower precision.
+- **When should the graph change?** I adapted the scoring objective for structure learning to balance early detection, recent evidence and stability across time windows.
+- **What drives an individual prediction?** I used Bayesian inference to measure how much predicted risk changes when one measurement shifts and the rest of a patient's evidence stays fixed. I then compared those explanations across time and patient groups.
 
-[Explore the methods, network diagrams and results](https://github.com/gilbiton1/prediabetes-thesis#readme)
+[Explore the objective, explanation method and network diagrams](https://github.com/gilbiton1/prediabetes-thesis#readme)
 
 ## Selected projects
 
